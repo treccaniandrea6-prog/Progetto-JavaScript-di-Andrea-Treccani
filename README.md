@@ -7,6 +7,9 @@ Questo progetto consiste in una semplice applicazione web che simula il funziona
 - Mostra un valore iniziale pari a **0**
 - Permette di aumentare o diminuire il valore tramite due pulsanti `+` e `-`
 - L'interfaccia è generata dinamicamente tramite **JavaScript puro**
+  
+## 🚀 Provalo online
+👉 https://glittery-marzipan-134164.netlify.app
 
 ## Tecnologie utilizzate
 
